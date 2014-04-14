@@ -2,6 +2,10 @@ This page shows you the current development of Nerve.
 
 # Music
 
+## Functions
+
+* Music analysis, pick out their characteristic, and can find their relationships.
+
 ## Tags
 
 ### Documentation
@@ -19,3 +23,10 @@ WMA Structure:
 WMA Frame Index: 
 
 [http://msdn.microsoft.com/en-us/library/ms867702.aspx](http://msdn.microsoft.com/en-us/library/ms867702.aspx)
+
+**M4A Reading**
+
+M4A Tag Frame Index:
+
+[http://www.jiscdigitalmedia.ac.uk/guide/aac-audio-and-the-mp4-media-format?abc2939]
+(http://www.jiscdigitalmedia.ac.uk/guide/aac-audio-and-the-mp4-media-format?abc2939)
