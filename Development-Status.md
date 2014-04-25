@@ -15,11 +15,14 @@ This page shows you the current development of Nerve.
 **ID3v2 Read**
 
 ID3v2.3 Structure:
+
 [http://id3.org/id3v2.3.0]
 (http://id3.org/id3v2.3.0)
 
 ID3v2.0 Structure:
+
 Many documents only detect ID3v2.3, but they totally ignore the 2.2 or earlier version. The frames are totally different between these two version. Here's the documentation of the ID3v2.0, this can be used from 2.0 to 2.2.
+
 [http://id3.org/id3v2-00]
 (http://id3.org/id3v2-00)
 
