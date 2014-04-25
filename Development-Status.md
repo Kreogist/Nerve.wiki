@@ -12,6 +12,11 @@ This page shows you the current development of Nerve.
 
 **ID3v1 Read**
 
+ID3v1 & ID3v1.1 Official Documentation:
+
+[http://id3.org/ID3v1]
+(http://id3.org/ID3v1)
+
 **ID3v2 Read**
 
 ID3v2.3 Structure:
