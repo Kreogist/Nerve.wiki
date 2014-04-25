@@ -19,6 +19,11 @@ ID3v1 & ID3v1.1 Official Documentation:
 
 **ID3v2 Read**
 
+ID3v2.4 Structure:
+
+[http://id3.org/id3v2.4.0-structure]
+(http://id3.org/id3v2.4.0-structure)
+
 ID3v2.3 Structure:
 
 [http://id3.org/id3v2.3.0]
