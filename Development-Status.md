@@ -4,6 +4,8 @@ This page shows you the current development of Nerve.
 
 ## Functions
 
+* Using MediaInfo library to analysis the basic information.
+
 * Music analysis, pick out their characteristic, and can find their relationships.
 
 ## Tags
@@ -35,6 +37,18 @@ Many documents only detect ID3v2.3, but they totally ignore the 2.2 or earlier v
 
 [http://id3.org/id3v2-00]
 (http://id3.org/id3v2-00)
+
+**APEv2 Tagging**
+
+APEv2 Structure
+
+[http://wiki.hydrogenaudio.org/index.php?title=APEv2_specification]
+(http://wiki.hydrogenaudio.org/index.php?title=APEv2_specification)
+
+APEv2 Tag keys
+
+[http://wiki.hydrogenaudio.org/index.php?title=APE_key]
+(http://wiki.hydrogenaudio.org/index.php?title=APE_key)
 
 **WMA Tagging**
 
