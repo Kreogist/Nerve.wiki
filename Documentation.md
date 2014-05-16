@@ -52,6 +52,10 @@ WMA Frame Index:
 
 **M4A Reading**
 
+M4A Structure:
+[http://atomicparsley.sourceforge.net/mpeg-4files.html]
+(http://atomicparsley.sourceforge.net/mpeg-4files.html)
+
 M4A Tag Frame Index:
 
 (In the 'The iTunes M4A schema' part)
