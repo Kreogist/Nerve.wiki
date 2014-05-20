@@ -69,3 +69,7 @@ WAV LIST chunk frames:
 
 [http://wiki.audacityteam.org/wiki/WAV]
 (http://wiki.audacityteam.org/wiki/WAV)
+
+A extended chunk frames list:
+[http://www.aelius.com/njh/wavemetatools/bsiwave_tag_map.html]
+(http://www.aelius.com/njh/wavemetatools/bsiwave_tag_map.html)
