@@ -62,3 +62,10 @@ M4A Tag Frame Index:
 
 [http://www.jiscdigitalmedia.ac.uk/guide/aac-audio-and-the-mp4-media-format?abc2939]
 (http://www.jiscdigitalmedia.ac.uk/guide/aac-audio-and-the-mp4-media-format?abc2939)
+
+**WAV Reading**
+
+WAV LIST chunk frames:
+
+[http://wiki.audacityteam.org/wiki/WAV]
+(http://wiki.audacityteam.org/wiki/WAV)
