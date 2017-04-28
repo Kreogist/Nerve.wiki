@@ -1,1 +1,1 @@
-© 2013－2014 Kreogist Dev Team.
+© 2013－2017 Kreogist Dev Team.
